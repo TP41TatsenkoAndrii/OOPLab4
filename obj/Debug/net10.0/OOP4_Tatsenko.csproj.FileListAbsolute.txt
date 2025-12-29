@@ -1,0 +1,14 @@
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\bin\Debug\net10.0\OOP4_Tatsenko.exe
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\bin\Debug\net10.0\OOP4_Tatsenko.deps.json
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\bin\Debug\net10.0\OOP4_Tatsenko.runtimeconfig.json
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\bin\Debug\net10.0\OOP4_Tatsenko.dll
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\bin\Debug\net10.0\OOP4_Tatsenko.pdb
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.AssemblyInfoInputs.cache
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.AssemblyInfo.cs
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.csproj.CoreCompileInputs.cache
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.dll
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\refint\OOP4_Tatsenko.dll
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.pdb
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\OOP4_Tatsenko.genruntimeconfig.cache
+D:\OOP\OOP4_Tatsenko\OOP4_Tatsenko\obj\Debug\net10.0\ref\OOP4_Tatsenko.dll
